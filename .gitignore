@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+/orbit_*.png
+/orbit_*.csv
